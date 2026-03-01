@@ -13,7 +13,7 @@ class ExpenseListScreen extends StatelessWidget {
     final expenseProvider = context.watch<ExpenseProvider>();
     final total = expenseProvider.totalExpense;
     return Scaffold(
-      appBar: AppBar(title: Center(child: const Text('Expenses'))),
+      appBar: AppBar(title: Center(child: const Text('Expenses Tracker in Category'))),
       body: Column(
         children: [
           Padding(
